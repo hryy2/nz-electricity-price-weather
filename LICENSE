@@ -1,0 +1,10 @@
+Code
+----
+No licence has been chosen for the code in this repository yet, so default
+copyright applies.
+
+Data
+----
+The CSV files and a3_electricity_weather.db are not covered by the licence of
+the code. They are shared under CC BY 4.0, with credit to the Electricity
+Authority (New Zealand) and Open-Meteo.com. See DATA_LICENSE.md.
