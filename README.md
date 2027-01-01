@@ -51,3 +51,7 @@ The project requires Python and the following packages: `pandas`, `matplotlib`, 
 This project started as university coursework completed by a team of two. It has since been tidied up and organised as a standalone project.
 
 I worked on data cleaning, exploratory analysis, the spike analysis, loading the database, and some of the SQL queries. My teammate led data collection, database schema design and the other research questions.
+
+## What came next
+
+I later built [ai-sql-assistant](https://github.com/hryy2/ai-sql-assistant) on top of this work. It lets you ask questions about the data in plain English, turns them into SQL queries and shows the results.
