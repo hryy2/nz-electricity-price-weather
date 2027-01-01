@@ -41,8 +41,8 @@ Here, "value" means the total dollar value of electricity for a day at a particu
 
 ## Run it
 
-1. Open `739 A4.ipynb` to collect, clean and analyse the data. The notebook downloads fresh data, so the results may change slightly between runs.
-2. Open `739 A3.ipynb` to build the SQLite database from `weather_electricity_cleaned.csv`.
+1. Open `electricity-weather-analysis.ipynb` to collect, clean and analyse the data. The notebook downloads fresh data, so the results may change slightly between runs.
+2. Open `build-sqlite-database.ipynb` to build the SQLite database from `weather_electricity_cleaned.csv`.
 
 The project requires Python and the following packages: `pandas`, `matplotlib`, `seaborn`, `requests`, `beautifulsoup4` and `ipython-sql`.
 
